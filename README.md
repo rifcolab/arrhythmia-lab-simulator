@@ -2,7 +2,7 @@
 
 An interactive, single-file web-based **ECG & ACLS Intervention Simulator** designed for medical education. It renders a real-time Lead II sweeping electrocardiogram calibrated to `25 mm/s`, tracks patient hemodynamics minute-by-minute, and simulates clinical and pharmacological responses across **12 cardiac rhythm scenarios** (from Sinus Rhythm to Cardiac Arrest).
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2ea44f?logo=github)](https://ricozumab.github.io/arrhythmia-lab-simulator/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2ea44f?logo=github)](https://rifcolab.github.io/arrhythmia-lab-simulator/)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-None%20(Vanilla%20HTML%2FCSS%2FJS)-3b82f6)
 
 ## Live Demo
