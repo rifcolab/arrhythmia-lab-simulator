@@ -7,7 +7,7 @@ An interactive, single-file web-based **ECG & ACLS Intervention Simulator** desi
 
 ## Live Demo
 
-Try it directly in your browser: **[ricozumab.github.io/arrhythmia-lab-simulator](https://ricozumab.github.io/arrhythmia-lab-simulator/)**
+Try it directly in your browser: **[ricozumab.github.io/arrhythmia-lab-simulator](https://rifcolab.github.io/arrhythmia-lab-simulator/)**
 
 ## Key Features
 
